@@ -3,9 +3,9 @@
  * Class File - Customizer Class
  *
  * @package Themalizer
- * @copyright 2019-2020 BoshDev - Bisharah Estephan
- * @author Bisharah Estephan (BoshDev Founder)
- * @link https://boshdev.com/ BoshDev
+ * @copyright 2019-2020 Bisharah Estephan
+ * @author Bisharah Estephan
+ * @link https://estephansoftware.com
  * @license http://www.opensource.org/licenses/bsd-license.php BSD License
  */
 

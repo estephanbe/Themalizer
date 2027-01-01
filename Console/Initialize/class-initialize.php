@@ -4,9 +4,9 @@
  * Initialize Class File
  *
  * @package Themalizer
- * @copyright 2019-2020 BoshDev - Bisharah Estephan
- * @author Bisharah Estephan (BoshDev Founder)
- * @link https://boshdev.com/ BoshDev
+ * @copyright 2019-2020 Bisharah Estephan
+ * @author Bisharah Estephan
+ * @link https://estephansoftware.com
  * @license http://www.opensource.org/licenses/bsd-license.php BSD License
  */
 
@@ -38,7 +38,7 @@ class Initialize extends Core
 
 	public $theme_author_company = '';
 
-	public $theme_author_uri = 'https://boshdev.com';
+	public $theme_author_uri = 'https://estephansoftware.com';
 
 	public $description = 'This theme is created for...';
 
