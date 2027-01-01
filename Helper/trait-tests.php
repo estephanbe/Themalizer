@@ -3,7 +3,7 @@
 /**
  * Tests.php
  *
- * @package BoshDev
+ * @package Themalizer
  */
 
 namespace Themalizer\Helper;
